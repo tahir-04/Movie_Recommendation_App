@@ -317,4 +317,5 @@ Sensitive credentials are never exposed
 
 **Outputs**
 
-<img width="1347" height="671" alt="ai_movie_recommendations1" src="https://github.com/user-attachments/assets/e8312e3b-f5f2-4dc4-b2f1-9afeed7a8601" />
+<img width="1347" height="671" alt="ai_movie_recommendations1" src="https://github.com/user-attachments/assets/d7c4d469-32f4-49e2-bcdb-a6efa683999d" />
+
