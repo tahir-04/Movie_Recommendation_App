@@ -121,7 +121,7 @@ while some criticized pacing.
 
 ---
 
-# 🏗️ System Architecture
+🏗️ System Architecture
 
 
             User
@@ -234,7 +234,6 @@ AI-Movie-Recommendation-App/
 │
 ├── README.md
 └── .gitignore
-
 
 ---
 
