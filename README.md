@@ -181,61 +181,7 @@ Movie Data AI Processing
 |---------|---------|
 | TMDB API | Movie Information |
 | Groq API | Generative AI |
-| Llama 3.3 Model | Recommendations & Sentiment Analysis |
-
-
----
-
-# 📂 Project Structure
-
-
-
-AI-Movie-Recommendation-App/
-
-│
-├── backend/
-│
-│ ├── app/
-│ │
-│ ├── api/
-│ │ ├── movie_routes.py
-│ │ ├── watchlist_routes.py
-│ │ └── recommendation_routes.py
-│ │
-│ ├── services/
-│ │ ├── tmdb_service.py
-│ │ ├── watchlist_service.py
-│ │ └── ai_service.py
-│ │
-│ ├── prompts/
-│ │ ├── recommendation_prompt.py
-│ │ └── sentiment_prompt.py
-│ │
-│ ├── config.py
-│ └── main.py
-│
-│
-├── frontend/
-│
-│ ├── src/
-│ │
-│ ├── api/
-│ │
-│ ├── components/
-│ │
-│ ├── hooks/
-│ │
-│ ├── pages/
-│ │
-│ └── types/
-│
-│
-├── screenshots/
-│
-├── README.md
-└── .gitignore
-
----
+| Llama 3.3 Model | Recommendations & Sentiment Analysis 
 
 # 🚀 Installation & Setup
 
