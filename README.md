@@ -314,8 +314,3 @@ API Integration	REST APIs
 API keys are stored using environment variables
 .env files are excluded from version control
 Sensitive credentials are never exposed
-
-**Outputs**
-
-<img width="1347" height="671" alt="ai_movie_recommendations1" src="https://github.com/user-attachments/assets/d7c4d469-32f4-49e2-bcdb-a6efa683999d" />
-
