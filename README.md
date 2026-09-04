@@ -1,4 +1,4 @@
-🎬 AI-Powered Movie Recommendation App
+# 🎬 **AI-Powered Movie Recommendation App**
 
 An AI-powered movie discovery platform that helps users search movies, explore ratings, manage personal watchlists, receive intelligent movie recommendations, and analyze audience sentiment using Generative AI.
 
